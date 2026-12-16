@@ -2,6 +2,24 @@
   "providers": [
     {
       "type": "bitmap",
+      "file": "drakescraft:gui/menus/panel_bank.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/menus/panel_votes.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "drakescraft:gui/icons/action_add.png",
       "ascent": 9,
       "height": 12,
@@ -214,6 +232,141 @@
       "height": 256,
       "chars": [
         ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/containers/container_anvil.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/containers/container_blast_furnace.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/containers/container_brewing.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/containers/container_chest_27.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/containers/container_crafting.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/containers/container_dispenser.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/containers/container_enchanting.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/containers/container_furnace.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/containers/container_grindstone.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/containers/container_hopper.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/containers/container_loom.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/containers/container_shulker.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/containers/container_smithing.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/containers/container_smoker.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/containers/container_stonecutter.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
       ]
     }
   ]
