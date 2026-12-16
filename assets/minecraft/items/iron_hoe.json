@@ -32,25 +32,8 @@
       "property": "minecraft:custom_model_data",
       "index": 0,
       "fallback": {
-        "type": "minecraft:select",
-        "property": "minecraft:display_context",
-        "cases": [
-          {
-            "when": [
-              "gui",
-              "ground",
-              "fixed"
-            ],
-            "model": {
-              "type": "minecraft:model",
-              "model": "minecraft:item/iron_hoe"
-            }
-          }
-        ],
-        "fallback": {
-          "type": "minecraft:model",
-          "model": "drakescraft:item/gear3d/iron_hoe"
-        }
+        "type": "minecraft:model",
+        "model": "minecraft:item/iron_hoe"
       },
       "entries": [
         {
@@ -102,25 +85,8 @@
               }
             ],
             "fallback": {
-              "type": "minecraft:select",
-              "property": "minecraft:display_context",
-              "cases": [
-                {
-                  "when": [
-                    "gui",
-                    "ground",
-                    "fixed"
-                  ],
-                  "model": {
-                    "type": "minecraft:model",
-                    "model": "minecraft:item/iron_hoe"
-                  }
-                }
-              ],
-              "fallback": {
-                "type": "minecraft:model",
-                "model": "drakescraft:item/gear3d/iron_hoe"
-              }
+              "type": "minecraft:model",
+              "model": "minecraft:item/iron_hoe"
             }
           }
         }

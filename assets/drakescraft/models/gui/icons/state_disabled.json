@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "drakescraft:gui/icons/state_disabled"
+  }
+}

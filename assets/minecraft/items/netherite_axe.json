@@ -4,25 +4,8 @@
     "property": "minecraft:custom_model_data",
     "index": 0,
     "fallback": {
-      "type": "minecraft:select",
-      "property": "minecraft:display_context",
-      "cases": [
-        {
-          "when": [
-            "gui",
-            "ground",
-            "fixed"
-          ],
-          "model": {
-            "type": "minecraft:model",
-            "model": "minecraft:item/netherite_axe"
-          }
-        }
-      ],
-      "fallback": {
-        "type": "minecraft:model",
-        "model": "drakescraft:item/gear3d/netherite_axe"
-      }
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_axe"
     },
     "entries": [
       {
@@ -83,25 +66,8 @@
             }
           ],
           "fallback": {
-            "type": "minecraft:select",
-            "property": "minecraft:display_context",
-            "cases": [
-              {
-                "when": [
-                  "gui",
-                  "ground",
-                  "fixed"
-                ],
-                "model": {
-                  "type": "minecraft:model",
-                  "model": "minecraft:item/netherite_axe"
-                }
-              }
-            ],
-            "fallback": {
-              "type": "minecraft:model",
-              "model": "drakescraft:item/gear3d/netherite_axe"
-            }
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_axe"
           }
         }
       }

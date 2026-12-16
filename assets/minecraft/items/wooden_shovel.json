@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "drakescraft:item/gear3d/wooden_shovel"
+    "model": "minecraft:item/wooden_shovel"
   }
 }

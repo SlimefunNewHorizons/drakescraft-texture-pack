@@ -39,25 +39,8 @@
       }
     ],
     "fallback": {
-      "type": "minecraft:select",
-      "property": "minecraft:display_context",
-      "cases": [
-        {
-          "when": [
-            "gui",
-            "ground",
-            "fixed"
-          ],
-          "model": {
-            "type": "minecraft:model",
-            "model": "minecraft:item/golden_hoe"
-          }
-        }
-      ],
-      "fallback": {
-        "type": "minecraft:model",
-        "model": "drakescraft:item/gear3d/golden_hoe"
-      }
+      "type": "minecraft:model",
+      "model": "minecraft:item/golden_hoe"
     }
   },
   "oversized_in_gui": true

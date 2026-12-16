@@ -1,0 +1,220 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/action_add.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/auction_house.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/fee_tag.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/mode_oneblock.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/mode_onechunk.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/mode_skyblock.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/mode_survival.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/nav_back.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/nav_next.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/player_warps.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/protection_claim.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/quota_meter.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/shop_buy.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/shop_sell.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/slimefun_market.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/state_disabled.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/tool_filter.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/tool_search.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/tool_sort.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/icons/wallet.png",
+      "ascent": 9,
+      "height": 12,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/menus/panel_auctions.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/menus/panel_claims.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/menus/panel_shop.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "drakescraft:gui/menus/panel_warps.png",
+      "ascent": 29,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}
