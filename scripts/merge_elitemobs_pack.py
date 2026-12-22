@@ -3,8 +3,8 @@
 
 Usage: python3 -I merge_elitemobs_pack.py <base.zip> <fmm_output.zip> <elitemobs_resource_pack_dir> <out.zip>
 
-Base files always win. In assets/minecraft only atlases, the default font and
-sounds/custom are merged. Glyphs already used by the base pack are dropped from
+Base files always win. In assets/minecraft only the block atlas, the default
+font and sounds/custom are merged. Glyphs already used by the base pack are dropped from
 the added fonts, and vanilla model or HUD overrides are never copied.
 """
 import json
@@ -14,11 +14,17 @@ import sys
 import zipfile
 
 FONT = "assets/minecraft/font/default.json"
-ATLASES = {"assets/minecraft/atlases/blocks.json", "assets/minecraft/atlases/gui.json"}
+BLOCKS = "assets/minecraft/atlases/blocks.json"
+GUI = "assets/minecraft/atlases/gui.json"
 
 
 def glyphs(provider):
     return {c for row in provider.get("chars", []) for c in row if c != "\0"} | set(provider.get("advances", {}))
+
+
+def texture_id(name):
+    parts = name.split("/")
+    return f"{parts[1]}:{'/'.join(parts[3:])[:-4]}"
 
 
 def main():
@@ -31,17 +37,18 @@ def main():
     for d in sorted(pathlib.Path(em_dir).iterdir()):
         layers.append({p.relative_to(d).as_posix(): p.read_bytes() for p in d.rglob("*") if p.is_file()})
 
-    merged = {n: json.loads(base.read(n)) for n in ATLASES | {FONT}}
+    merged = {n: json.loads(base.read(n)) for n in (BLOCKS, FONT)}
     used = set().union(*(glyphs(p) for p in merged[FONT]["providers"]))
-    added, sounds, skipped, dropped = {}, {}, [], set()
+    added, sounds, skipped, dropped, atlas_sources = {}, {}, [], set(), []
     for layer in layers:
         for name, data in layer.items():
             parts = name.split("/")
             if parts[0] != "assets":
                 continue
-            if name in ATLASES:
-                sources = merged[name]["sources"]
-                sources += [s for s in json.loads(data)["sources"] if s not in sources]
+            if name == BLOCKS:
+                atlas_sources += [s for s in json.loads(data)["sources"] if "resource" in s]
+            elif name == GUI:
+                skipped.append(name)
             elif name == FONT:
                 fresh = set()
                 for p in json.loads(data)["providers"]:
@@ -70,6 +77,23 @@ def main():
             value = {**value, **json.loads(base.read(name))}
         merged[name] = value
 
+    # Only textures that models use go into the block atlas. Menu images there would
+    # turn off mipmaps for every block, because their sizes are not multiples of 16.
+    used_textures = set()
+    for name, data in added.items():
+        if name.endswith(".json") and name.split("/")[2] == "models":
+            textures = json.loads(data).get("textures") or {}
+            used_textures |= {t for t in textures.values() if isinstance(t, str) and not t.startswith("#")}
+    def exists(texture):
+        space, path = texture.split(":", 1)
+        return f"assets/{space}/textures/{path}.png" in added
+    sources = merged[BLOCKS]["sources"]
+    named = {s["resource"]: s for s in atlas_sources}
+    for texture in sorted(t for t in used_textures if ":" in t and exists(t)):
+        source = named.get(texture, {"type": "single", "resource": texture})
+        if source not in sources:
+            sources.append(source)
+
     small = []
     for name, data in added.items():
         if name.endswith((".json", ".mcmeta")):
@@ -77,7 +101,7 @@ def main():
         if name.endswith(".png"):
             assert data[:8] == b"\x89PNG\r\n\x1a\n", name
             w, h = struct.unpack(">II", data[16:24])
-            if (w % 16 or h % 16) and "/entity/" in name:
+            if (w % 16 or h % 16) and texture_id(name) in used_textures:
                 small.append((name, w, h))
     with zipfile.ZipFile(out_path, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as out:
         for info in base.infolist():
