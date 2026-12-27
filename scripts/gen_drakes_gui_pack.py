@@ -534,9 +534,8 @@ def render_drakes_panel(accent_hex, banner_hex, banner_trim_hex):
     # 1. Main chest panel centered at x=40..215 (176px wide), y=16..237 (222px tall)
     g.box(40, 16, 176, 222, STONE_M, OUT, hi=STONE_L, lo=STONE_D)
 
-    # 2. Top Centered Title Plaque (y=4..25, x=68..187)
-    g.box(68, 4, 120, 22, STONE_D, OUT, hi=GOLD, lo=GOLD_D)
-    g.rect(72, 7, 112, 16, hex_rgba("#141a24"))
+    # 2. Title bar, right behind the vanilla title text (y=22..30, starts at x=48)
+    g.box(46, 18, 164, 15, hex_rgba("#141a24"), OUT, hi=GOLD, lo=GOLD_D)
 
     # 3. Left & Right Obsidian-Dragon Pillars (x=10..39 and x=216..245, y=14..156)
     for px in (12, 218):
